@@ -294,7 +294,7 @@ footer{padding-top:40px;font-family:var(--font-mono);font-size:.78rem;color:var(
       </div>
 
       <h1>Mohd Rizwan</h1>
-      <p class="role">Software Engineer · Full-Stack &amp; Applied AI</p>
+      <p class="role">Software Engineer · AI + Full-Stack Developer</p>
       <p class="location">📍 Delhi NCR, India</p>
       <span class="availability"><span class="dot"></span> Open to work · Hybrid / Remote</span>
 
@@ -340,7 +340,8 @@ footer{padding-top:40px;font-family:var(--font-mono);font-size:.78rem;color:var(
         Full-stack software engineer with <strong>2.5+ years</strong> shipping production apps in
         <strong>Angular, TypeScript, Python and Java/Spring Boot</strong> — and AI features end to end in healthcare:
         fine-tuned <strong>YOLO on 25,000+ images (36 classes)</strong>, built <strong>speech, NLP and OCR</strong>
-        pipelines, a <strong>Neo4j</strong> graph diagnostic engine, and RAG / LLM features.
+        pipelines, a <strong>Neo4j</strong> graph diagnostic engine, and <strong>RAG / LLM</strong> features —
+        including a LoRA-fine-tuned LLM shipped to Hugging Face. Currently going deep on LangChain / LangGraph.
       </p>
       <div class="stat-row">
         <div class="stat reveal"><span class="stat-num" data-counter data-target="2.5" data-suffix="+" data-decimals="1">0</span><span class="stat-label">Years of experience</span></div>
@@ -411,9 +412,21 @@ footer{padding-top:40px;font-family:var(--font-mono);font-size:.78rem;color:var(
         <article class="project-card feature" data-reveal="scale">
           <span class="project-tag">Production · Healthcare AI</span>
           <h3>Dental AI Diagnostic Engine</h3>
-          <p>A Neo4j graph rule engine modeling symptom–condition relationships for differential diagnosis, driven by a conversational intake flow and a Bayesian next-question strategy. Paired with a YOLO model fine-tuned on 25,000+ images across 36 disease classes (plus R-CNN), served through Docker and REST APIs.</p>
+          <p>A Neo4j graph rule engine modeling symptom–condition relationships for differential diagnosis, driven by a conversational intake flow and a Bayesian next-question strategy. Paired with a YOLO model fine-tuned on 25,000+ images across 36 disease classes (plus R-CNN) and a CBCT/DICOM 3D pipeline, served through Docker and REST APIs.</p>
           <div class="chip-row">
-            <span class="chip accent">Neo4j</span><span class="chip accent">YOLO</span><span class="chip accent">R-CNN</span><span class="chip">Python</span><span class="chip">Docker</span><span class="chip">REST APIs</span>
+            <span class="chip accent">Neo4j</span><span class="chip accent">YOLO</span><span class="chip accent">R-CNN</span><span class="chip">DICOM</span><span class="chip">Docker</span><span class="chip">REST APIs</span>
+          </div>
+        </article>
+
+        <article class="project-card feature" data-reveal="scale">
+          <span class="project-tag">Full-Stack · AI · Deployed on AWS</span>
+          <h3>SwasthyaQueue — Hospital Queue &amp; Triage</h3>
+          <p>Multi-tenant hospital queue &amp; triage system in <strong>Java 17, Spring Boot, PostgreSQL, Redis, Kafka and Angular</strong>: 15 REST APIs, a triage priority engine (severity + aging), cross-department routing and wait-time alerts. Tenant isolation via signed JWT claims (Spring Security), optimistic locking against race conditions, Redis-cached priority scores, JUnit 5 / Mockito in GitHub Actions CI. A FastAPI OCR microservice powers a RAG layer over prescriptions and lab reports. Containerized and deployed on AWS.</p>
+          <div class="chip-row">
+            <span class="chip">Java 17</span><span class="chip">Spring Boot</span><span class="chip accent">Kafka</span><span class="chip">Redis</span><span class="chip">PostgreSQL</span><span class="chip">Angular</span><span class="chip accent">RAG</span><span class="chip">AWS</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/RIZWAN1428/SwasthyaQueue" target="_blank" rel="noopener">View repo ↗</a>
           </div>
         </article>
 
@@ -423,6 +436,31 @@ footer{padding-top:40px;font-family:var(--font-mono);font-size:.78rem;color:var(
           <p>Voice-first medical assistant — faster-whisper STT, a DeBERTa-v3 NLI cross-encoder to understand patient answers, a Neo4j Bayesian engine to choose the next question and predict the disease, and Edge TTS. Layered Python REST API with locally loaded models for offline deployment.</p>
           <div class="chip-row">
             <span class="chip accent">DeBERTa-v3</span><span class="chip accent">faster-whisper</span><span class="chip">Edge TTS</span><span class="chip">Neo4j</span><span class="chip">FastAPI</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-reveal="left">
+          <span class="project-tag">LLM · Fine-Tuning</span>
+          <h3>Code-Explainer LLM (LoRA)</h3>
+          <p>Fine-tuned Qwen2.5-0.5B with LoRA to explain source code, with the adapter published to the Hugging Face Hub. End to end: dataset prep, PEFT training in a notebook, evaluation and model card.</p>
+          <div class="chip-row">
+            <span class="chip accent">LoRA / PEFT</span><span class="chip accent">Qwen2.5</span><span class="chip accent">Hugging Face</span><span class="chip">PyTorch</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/RIZWAN1428/model-finetune-lora" target="_blank" rel="noopener">Repo ↗</a>
+            <a href="https://huggingface.co/Rizz342/code-explainer-lora" target="_blank" rel="noopener">HF model ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-reveal="right">
+          <span class="project-tag">AI · RAG · Evaluation</span>
+          <h3>RAG Pipeline + RAGAS Eval</h3>
+          <p>Retrieval-augmented generation over Wikipedia with FAISS and ChromaDB vector stores, benchmarked with the RAGAS framework for faithfulness, answer relevance and context precision.</p>
+          <div class="chip-row">
+            <span class="chip accent">RAG</span><span class="chip accent">FAISS</span><span class="chip accent">ChromaDB</span><span class="chip accent">RAGAS</span><span class="chip">Python</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/RIZWAN1428/rag-ragas-eval" target="_blank" rel="noopener">Repo ↗</a>
           </div>
         </article>
 
@@ -444,27 +482,14 @@ footer{padding-top:40px;font-family:var(--font-mono);font-size:.78rem;color:var(
           </div>
         </article>
 
-        <article class="project-card feature" data-reveal="scale">
-          <span class="project-tag">Side Project · In Progress</span>
-          <h3>SwasthyaQueue — Multi-Tenant Hospital Queue &amp; Triage</h3>
-          <p>Full-stack system in <strong>Java 17, Spring Boot, PostgreSQL, Redis and Angular</strong>: 15 REST APIs, a triage priority engine (severity + aging), a cross-department prerequisite router and wait-time alerts. Tenant isolation via hospital ID in signed JWT claims with STAFF/ADMIN roles (Spring Security); race conditions prevented with optimistic locking; live priority scores cached in Redis with scheduled sync; JUnit 5 / Mockito tests in GitHub Actions CI. A FastAPI OCR microservice powers a RAG layer over prescriptions and lab reports — retrieval done, LLM generation in progress.</p>
-          <div class="chip-row">
-            <span class="chip">Java 17</span><span class="chip">Spring Boot</span><span class="chip">Spring Security (JWT)</span><span class="chip">PostgreSQL</span><span class="chip">Redis</span><span class="chip">Angular</span><span class="chip accent">RAG</span><span class="chip">FastAPI</span><span class="chip">GitHub Actions</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/RIZWAN1428/SwasthyaQueue" target="_blank" rel="noopener">View repo ↗</a>
-          </div>
-        </article>
-
       </div>
 
       <div class="more-row reveal">
-        <span class="lbl">// also built</span>
-        <span>Expense Tracker — Angular + Spring Boot CRUD
-          (<a href="https://github.com/RIZWAN1428/expense-tracker" target="_blank" rel="noopener">frontend</a> ·
-           <a href="https://github.com/RIZWAN1428/expense-trackerwo" target="_blank" rel="noopener">backend</a>)</span>
-        <span>ChitChat — real-time WebSocket messaging
-          (<a href="https://github.com/RIZWAN1428/ChitChat" target="_blank" rel="noopener">repo</a>)</span>
+        <span class="lbl">// also on github</span>
+        <span><a href="https://github.com/RIZWAN1428/studymate-ai" target="_blank" rel="noopener">studymate-ai</a></span>
+        <span><a href="https://github.com/RIZWAN1428/smart-bookmark-app" target="_blank" rel="noopener">smart-bookmark-app</a></span>
+        <span><a href="https://github.com/RIZWAN1428/Cryptic" target="_blank" rel="noopener">Cryptic</a></span>
+        <span class="lbl">+ 20 more → github.com/RIZWAN1428</span>
       </div>
     </section>
 
@@ -477,7 +502,7 @@ footer{padding-top:40px;font-family:var(--font-mono);font-size:.78rem;color:var(
       <div class="skills-block">
         <h4>AI / ML</h4>
         <div class="chip-row flip">
-          <span class="chip accent">LLM Integration</span><span class="chip accent">RAG</span><span class="chip accent">Vector Embeddings</span><span class="chip accent">Semantic Search</span><span class="chip accent">Prompt Engineering</span><span class="chip accent">PyTorch</span><span class="chip accent">Hugging Face</span><span class="chip accent">YOLO / R-CNN</span><span class="chip accent">faster-whisper</span><span class="chip accent">Edge TTS</span><span class="chip accent">DeBERTa-v3</span><span class="chip accent">PaddleOCR</span><span class="chip accent">RapidOCR</span>
+          <span class="chip accent">LLM Integration</span><span class="chip accent">RAG</span><span class="chip accent">LangChain</span><span class="chip accent">LangGraph</span><span class="chip accent">LoRA / PEFT Fine-Tuning</span><span class="chip accent">FAISS</span><span class="chip accent">ChromaDB</span><span class="chip accent">RAGAS</span><span class="chip accent">Vector Embeddings</span><span class="chip accent">Semantic Search</span><span class="chip accent">Prompt Engineering</span><span class="chip accent">PyTorch</span><span class="chip accent">Hugging Face</span><span class="chip accent">YOLO / R-CNN</span><span class="chip accent">faster-whisper</span><span class="chip accent">Edge TTS</span><span class="chip accent">DeBERTa-v3</span><span class="chip accent">PaddleOCR</span><span class="chip accent">RapidOCR</span>
         </div>
       </div>
       <div class="skills-block">
@@ -507,7 +532,7 @@ footer{padding-top:40px;font-family:var(--font-mono);font-size:.78rem;color:var(
       <div class="skills-block">
         <h4>Cloud, DevOps &amp; Practices</h4>
         <div class="chip-row flip">
-          <span class="chip">AWS</span><span class="chip">Docker</span><span class="chip">GitHub Actions (CI/CD)</span><span class="chip">Maven</span><span class="chip">Postman</span><span class="chip">JUnit 5 / Mockito</span><span class="chip">Clean Architecture</span><span class="chip">DSA</span><span class="chip">Concurrency</span><span class="chip">Multi-tenancy</span>
+          <span class="chip">AWS</span><span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">Kafka</span><span class="chip">Jenkins</span><span class="chip">GitHub Actions (CI/CD)</span><span class="chip">Nginx</span><span class="chip">Prometheus</span><span class="chip">Grafana</span><span class="chip">Maven</span><span class="chip">Postman</span><span class="chip">JUnit 5 / Mockito</span><span class="chip">Clean Architecture</span><span class="chip">DSA (NeetCode 150)</span><span class="chip">Concurrency</span><span class="chip">Multi-tenancy</span>
         </div>
       </div>
     </section>

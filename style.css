@@ -292,6 +292,7 @@ code { font: 500 .92em/1 ui-monospace, "Cascadia Mono", Consolas, monospace; pad
 .repo { display: grid; grid-template-columns: minmax(200px, 4fr) 7fr minmax(96px, auto); gap: var(--s4) var(--s7); padding-block: var(--s6); border-bottom: 1px solid var(--line); }
 .repo p:not(.work-tag) { color: var(--soft); max-width: 64ch; }
 .repo .work-tag { margin-top: var(--s1); }
+.repo strong { color: var(--ink); }
 .repo .chips { margin-top: var(--s4); }
 .repo-links { display: flex; flex-direction: column; align-items: flex-end; gap: var(--s1); }
 .repo-links a, .also a { font-weight: 600; color: var(--brand); text-underline-offset: 4px; text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); }

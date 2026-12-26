@@ -697,7 +697,7 @@ if(hasGSAP&&window.ScrollTrigger&&!reduce){
   }
 
   /* Generic fade-up reveals */
-  gsap.utils.toArray('.reveal').forEach(el=>{
+  gsap.utils.toArray('.reveal:not(.stat)').forEach(el=>{
     gsap.from(el,{y:26,opacity:0,duration:.8,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%'}});
   });
 
